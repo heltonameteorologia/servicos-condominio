@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Serviços no Condomínio</title>
+
+        <style>
+
+            body{
+                font-family: Arial;
+                background:#f4f4f4;
+                text-align:center;
+                margin:0;
+                /* display:flex;
+                flex-direction:column; */
+               
+            }
+
+            header{
+                background:#2c3e50;
+                color:white;
+                padding:20px;
+                display:flex;
+                flex-direction:column;
+                margin:0;
+            }
+
+            .servico{
+                background:white;
+                padding:20px;
+                width:220px;
+                border-radius:8px;
+                box-shadow:0 0 5px rgba(0,0,0,0.2);
+                display:flex;
+                flex-direction:column;
+                align-items:center;
+            }
+
+            .servico img{
+                width:100%;
+                border-radius:6px;
+                margin:10px 0;
+            }
+
+            button{
+                background:#25D366;
+                color:white;
+                border:none;
+                padding:10px 20px;
+                font-size:16px;
+                border-radius:5px;
+                cursor:pointer;
+            }
+
+            button:hover{
+                background:#1da851;
+            }
+
+            .container{
+                display:flex;
+                justify-content:center;
+                gap:20px;
+                flex-wrap:wrap;
+                margin-top:20px;
+            }
+
+        </style>
+
+    </head>
+
+    <body>
+
+        <header>
+            <h1>Serviços no Condomínio</h1>
+            <p>Pedidos rápidos pelo WhatsApp</p>
+        </header>
+
+        <div class="container">
+
+            <div class="servico">
+                <!-- <h2>📄 Impressões</h2>
+                <p>Impressões preto e branco e colorido.</p> -->
+
+                <img src="image/impressao.jpeg" alt="Serviço de impressão">
+
+                <a href="https://wa.me/5521971811990?text=Olá%20quero%20fazer%20uma%20impressão">
+                <button>Solicitar</button>
+                </a>
+            </div>
+
+            <div class="servico">
+                <!-- <h2>🔑 Cópia de Chaves</h2>
+                <p>Cópia de chaves simples.</p> -->
+
+                <img src="image/chave.jpeg" alt="Cópia de chave">
+
+                <a href="https://wa.me/5521971811990?text=Olá%20preciso%20de%20cópia%20de%20chave">
+                <button>Solicitar</button>
+                </a>
+            </div>
+
+        </div>
+
+    </body>
+
+</html>
